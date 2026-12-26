@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The natural prime predicate excludes zero and one.",
+      "clause": "prime",
+      "conclusion": "A composite with the same decimal property cannot qualify.",
+      "definitions": "The predicate uses primality on a natural number.",
+      "dependencies": "The pinned Mathlib characterization has the exact divisor condition.",
+      "hypotheses": "The candidate is prime before any claim of membership is made.",
+      "nonvacuity": "Seven gives a qualifying example and four cannot be prime.",
+      "quantifiers": "Each proposed candidate is subject to the same primality check.",
+      "scope_and_credit": "Primality is part of Pang Ern's title and scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The initial example is forty-nine with a one-digit suffix.",
+      "clause": "original",
+      "conclusion": "The arithmetic equality represents a cut in the prime square.",
+      "definitions": "Natural exponent two squares the candidate, independently of its decimal width.",
+      "dependencies": "The source's arithmetic examples verify the exponent convention.",
+      "hypotheses": "The decimal blocks come from the squared value.",
+      "nonvacuity": "Thirteen squared is one hundred sixty-nine.",
+      "quantifiers": "For each tested prime the square itself is used.",
+      "scope_and_credit": "The mathematical operation is credited to the original entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A split involving three blocks provides no witness to this predicate.",
+      "clause": "blocks",
+      "conclusion": "One such ordered split suffices to qualify.",
+      "definitions": "Each chosen root supplies one of the two decimal blocks.",
+      "dependencies": "The verified digit formula expresses exactly one concatenation operation.",
+      "hypotheses": "The full square is the concatenation of just these two blocks.",
+      "nonvacuity": "The split for nineteen takes thirty-six on the left and one on the right.",
+      "quantifiers": "The existential choices are an ordered pair of natural roots.",
+      "scope_and_credit": "The final source specifies exactly two blocks.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A one-digit positive block is allowed, including one.",
+      "clause": "positive",
+      "conclusion": "Only two nonzero square blocks can give a witness.",
+      "definitions": "Strictly positive roots give strictly positive square blocks.",
+      "dependencies": "Positive values permit the canonical digit representation without padding.",
+      "hypotheses": "Neither chosen block may be zero.",
+      "nonvacuity": "The nineteen example uses a right square of one.",
+      "quantifiers": "Both of the existentially chosen roots are constrained.",
+      "scope_and_credit": "The conditions implement the source qualification nonzero.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The example thirteen has larger left square while seven has smaller left square.",
+      "clause": "unequal",
+      "conclusion": "Two identical squares cannot qualify as the two blocks.",
+      "definitions": "The inequality compares the squared roots, so it compares the actual blocks.",
+      "dependencies": "No order comparison is imported into the target from the earlier revision.",
+      "hypotheses": "The property does not require either order of their sizes.",
+      "nonvacuity": "Both orientations occur in the displayed source examples.",
+      "quantifiers": "Distinction is checked between the two squared block values.",
+      "scope_and_credit": "The fixed revision and Hasler's revision history support this exact distinction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Right square nine gives width one. Padded sequences with a leading zero are excluded.",
+      "clause": "decimal",
+      "conclusion": "The displayed equality is the place-value identity for decimal concatenation.",
+      "definitions": "Ten raised to that width is the multiplier of the left block.",
+      "dependencies": "The pinned append lemma uses least-significant-first argument order and the result matches the target.",
+      "hypotheses": "The right block is positive and its usual digit list has no leading zeroes.",
+      "nonvacuity": "The pair sixteen and nine evaluates to one hundred sixty-nine.",
+      "quantifiers": "The digits of the right square determine an exact natural width for every cut.",
+      "scope_and_credit": "The last qualification follows Hasler's clarification of the original rule.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bound zero is allowed and examples satisfy it.",
+      "clause": "unbounded",
+      "conclusion": "An unbounded subset of natural numbers is infinite, giving the exact conjecture.",
+      "definitions": "Unboundedness is represented directly as existence above each bound.",
+      "dependencies": "The two documented approaches remain conditional on unproved unboundedness or analytic assumptions.",
+      "hypotheses": "Every produced value must satisfy all the original decimal conditions.",
+      "nonvacuity": "A finite verified list cannot witness the assertion for bounds at or above its maximum.",
+      "quantifiers": "The target quantifies over every natural bound and produces a greater qualifying prime.",
+      "scope_and_credit": "Infinitude is explicitly attributed to Pang Ern in the fixed entry.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4719bfe5e0876406b0daacf64cece2ea5549b3d4ac777009be4a12aa1c4f1bff",
+  "repository": "lean4human/L4H-20261226-092921-F163-PangPrimeSquareConcatenations",
+  "reviewer_operation": "site-review-X3NmVqmLiKusbwho5r26ZI4LkIhNE2Qo1slRXdkaf9A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line seven conjectures infinitude. The Lean condition gives a qualifying prime exceeding every natural bound. For natural numbers this is equivalent to an infinite set of primes. Both cited reductions require unproved arithmetic hypotheses and do not resolve the conjecture.",
+  "source_digest": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b",
+  "target_id": "proposition"
+}
