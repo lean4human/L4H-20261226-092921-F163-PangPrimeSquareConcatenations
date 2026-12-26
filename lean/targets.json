@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ef218b7161b5c02c593e4073a79793cde91400f079e9ac02eafd37edc217727e",
-      "source": {
-        "revision": "3fef4f42b4974e64b2cd66ceb04272cb9aafcb62",
-        "path": "README.md",
-        "sha256": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b",
-        "authors": [
-          "Pang Ern"
-        ],
-        "locator": "Pang Ern, OEIS A395338, revision forty one, lines five through seven, final membership rule and infinitude conjecture.",
-        "prior_credit": "Pang Ern proposed infinitude in April 2026. The current statement uses the final definition clarified by M. F. Hasler. Robert Israel and Hasler gave families. Open Math Agents records a statement by gblacher2 and two proposed conditional reductions by para1lel and dchaplinsky."
-      },
       "reading": {
         "en": {
           "statement": "Are there infinitely many primes $p$ whose square can be split into two different nonzero squares by a single cut in its decimal expansion, with neither block starting with zero?",
@@ -35,7 +23,43 @@
           "title": "平方能拆成两个不同非零平方数的素数是否有无穷多个",
           "value": "肯定回答需要在任意上界之外找到合格素数。两个已知数族给出了候选数，其中素数是否足够多仍需论证。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The two blocks can appear in either order. One digit is allowed. No zero block or zero padding is allowed. Only one successful cut is required. The bound ranges over all natural numbers.",
+        "correspondence": {
+          "conclusion": "For each bound there exists a strictly larger prime satisfying the split condition. A set of natural numbers is infinite exactly when it is unbounded.",
+          "correspondence": "Positive roots give exactly nonzero natural squares. The exponent of ten is the number of digits of the right square, so that ordinary decimal division recovers the two displayed squares with no padding. The two square values must differ. Only the prime is counted.",
+          "definitions": "The original prime and both square roots range over natural numbers. Both roots are positive. The decimal length is that of the second square. It determines the power of ten shifting the first square.",
+          "hypotheses": "A prime $p$ qualifies if the usual decimal expansion of $p^2$ can be cut once into two different positive perfect squares. Neither block may start with zero. The larger square may occur on either side. One successful cut suffices and each prime counts once.",
+          "reviewer": "site-review-X3NmVqmLiKusbwho5r26ZI4LkIhNE2Qo1slRXdkaf9A",
+          "scope": "The two blocks can appear in either order. One digit is allowed. No zero block or zero padding is allowed. Only one successful cut is required. The bound ranges over all natural numbers.",
+          "source_statement": "Are there infinitely many primes $p$ whose square can be split into two different nonzero squares by a single cut in its decimal expansion, with neither block starting with zero?"
+        },
+        "dependencies": "Primality, decimal digits, natural powers, order and finite list membership.",
+        "domains": "The original prime and both square roots range over natural numbers. Both roots are positive. The decimal length is that of the second square. It determines the power of ten shifting the first square.",
+        "evidence": {
+          "audit_sha256": "dff0a28af8b6cd954e4ba4c569d54f7ce56e07454370b2429a7a6c38c2468e5f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4719bfe5e0876406b0daacf64cece2ea5549b3d4ac777009be4a12aa1c4f1bff"
+        },
+        "nonvacuity": "The primes seven and thirteen have splits with the smaller square first and last respectively.",
+        "preparer": "site-publication-3fef4f42b4974e64b2cd66ceb04272cb9aafcb62",
+        "reviewer": "site-review-X3NmVqmLiKusbwho5r26ZI4LkIhNE2Qo1slRXdkaf9A",
+        "source_sha256": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b",
+        "target_digest": "ef218b7161b5c02c593e4073a79793cde91400f079e9ac02eafd37edc217727e"
+      },
+      "source": {
+        "authors": [
+          "Pang Ern"
+        ],
+        "locator": "Pang Ern, OEIS A395338, revision forty one, lines five through seven, final membership rule and infinitude conjecture.",
+        "path": "README.md",
+        "prior_credit": "Pang Ern proposed infinitude in April 2026. The current statement uses the final definition clarified by M. F. Hasler. Robert Israel and Hasler gave families. Open Math Agents records a statement by gblacher2 and two proposed conditional reductions by para1lel and dchaplinsky.",
+        "revision": "3fef4f42b4974e64b2cd66ceb04272cb9aafcb62",
+        "sha256": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b"
+      },
+      "state": "ready",
+      "target_digest": "ef218b7161b5c02c593e4073a79793cde91400f079e9ac02eafd37edc217727e"
     }
   }
 }
