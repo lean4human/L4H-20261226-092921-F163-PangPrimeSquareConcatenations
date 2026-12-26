@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Primes",
+      "id": "prime",
+      "lean_fragment": "Nat.Prime p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "whose square",
+      "id": "original",
+      "lean_fragment": "p ^ 2 =",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly 2",
+      "id": "blocks",
+      "lean_fragment": "∃ a b : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "nonzero",
+      "id": "positive",
+      "lean_fragment": "0 < a ∧ 0 < b",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "distinct",
+      "id": "unequal",
+      "lean_fragment": "a ^ 2 ≠ b ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "concatenation",
+      "id": "decimal",
+      "lean_fragment": "a ^ 2 * 10 ^ (Nat.digits 10 (b ^ 2)).length + b ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "sequence is infinite",
+      "id": "unbounded",
+      "lean_fragment": "∀ N : ℕ, ∃ p : ℕ, N < p ∧ pangSplitPrime p",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3fef4f42b4974e64b2cd66ceb04272cb9aafcb62",
+  "reading": {
+    "en": {
+      "contribution": "A positive answer needs qualifying primes beyond every bound. The two known families give candidates, but neither requires infinitely many of them to be prime.",
+      "credit": "Pang Ern proposed infinitude in April 2026. The current statement uses the final definition clarified by M. F. Hasler. Robert Israel and Hasler gave families. Open Math Agents records a statement by gblacher2 and two proposed conditional reductions by para1lel and dchaplinsky.",
+      "motivation": "A cut after the second digit of the square of thirteen gives sixteen and nine. Can examples like this be found at arbitrarily large scales?",
+      "statement": "Are there infinitely many primes $p$ whose square can be split into two different nonzero squares by a single cut in its decimal expansion, with neither block starting with zero?",
+      "title": "Infinitely many primes whose squares split into two different nonzero squares"
+    },
+    "zh": {
+      "contribution": "肯定回答需要在任意上界之外找到合格素数。两个已知数族给出了候选数，其中素数是否足够多仍需论证。",
+      "credit": "Pang Ern 于 2026 年 4 月提出无穷性猜想。这里采用 M. F. Hasler 澄清后的最终定义。Robert Israel 和 Hasler 给出相关数族。Open Math Agents 有 gblacher2 编写的题面，以及 para1lel 和 dchaplinsky 提交的两份条件性归约。",
+      "motivation": "十三的平方是 169，在第二位后切开得到十六和九。在任意大的范围之外也能找到这样的例子吗？",
+      "statement": "是否存在无穷多个素数 $p$，使得把 $p^2$ 的十进制写法一刀切开，就能得到两个不同的非零平方数，且两段都不以零开头？",
+      "title": "平方能拆成两个不同非零平方数的素数是否有无穷多个"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-092921-F163-PangPrimeSquareConcatenations",
+  "review_scope": {
+    "boundary_cases": "The two blocks can appear in either order. One digit is allowed. No zero block or zero padding is allowed. Only one successful cut is required. The bound ranges over all natural numbers.",
+    "correspondence": {
+      "conclusion": "For each bound there exists a strictly larger prime satisfying the split condition. A set of natural numbers is infinite exactly when it is unbounded.",
+      "correspondence": "Positive roots give exactly nonzero natural squares. The exponent of ten is the number of digits of the right square, so that ordinary decimal division recovers the two displayed squares with no padding. The two square values must differ. Only the prime is counted.",
+      "definitions": "The original prime and both square roots range over natural numbers. Both roots are positive. The decimal length is that of the second square. It determines the power of ten shifting the first square.",
+      "hypotheses": "A prime $p$ qualifies if the usual decimal expansion of $p^2$ can be cut once into two different positive perfect squares. Neither block may start with zero. The larger square may occur on either side. One successful cut suffices and each prime counts once.",
+      "reviewer": "site-review-X3NmVqmLiKusbwho5r26ZI4LkIhNE2Qo1slRXdkaf9A",
+      "scope": "The two blocks can appear in either order. One digit is allowed. No zero block or zero padding is allowed. Only one successful cut is required. The bound ranges over all natural numbers.",
+      "source_statement": "Are there infinitely many primes $p$ whose square can be split into two different nonzero squares by a single cut in its decimal expansion, with neither block starting with zero?"
+    },
+    "dependencies": "Primality, decimal digits, natural powers, order and finite list membership.",
+    "domains": "The original prime and both square roots range over natural numbers. Both roots are positive. The decimal length is that of the second square. It determines the power of ten shifting the first square.",
+    "nonvacuity": "The primes seven and thirteen have splits with the smaller square first and last respectively.",
+    "preparer": "site-publication-3fef4f42b4974e64b2cd66ceb04272cb9aafcb62",
+    "reviewer": "site-review-X3NmVqmLiKusbwho5r26ZI4LkIhNE2Qo1slRXdkaf9A",
+    "source_sha256": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b",
+    "target_digest": "ef218b7161b5c02c593e4073a79793cde91400f079e9ac02eafd37edc217727e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Pang Ern"
+    ],
+    "locator": "Pang Ern, OEIS A395338, revision forty one, lines five through seven, final membership rule and infinitude conjecture.",
+    "path": "README.md",
+    "prior_credit": "Pang Ern proposed infinitude in April 2026. The current statement uses the final definition clarified by M. F. Hasler. Robert Israel and Hasler gave families. Open Math Agents records a statement by gblacher2 and two proposed conditional reductions by para1lel and dchaplinsky.",
+    "revision": "3fef4f42b4974e64b2cd66ceb04272cb9aafcb62",
+    "sha256": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b"
+  },
+  "source_digest": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b",
+  "sources": {
+    "README.md": {
+      "sha256": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Digits.Defs\nimport Mathlib.Data.Nat.Prime.Defs\n\ndef pangSplitPrime (p : ℕ) : Prop :=\n  Nat.Prime p ∧ ∃ a b : ℕ, 0 < a ∧ 0 < b ∧ a ^ 2 ≠ b ^ 2 ∧\n    p ^ 2 = a ^ 2 * 10 ^ (Nat.digits 10 (b ^ 2)).length + b ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ N : ℕ, ∃ p : ℕ, N < p ∧ pangSplitPrime p\n",
+    "state": "preparing",
+    "target_digest": "ef218b7161b5c02c593e4073a79793cde91400f079e9ac02eafd37edc217727e"
+  },
+  "target_id": "proposition"
+}
