@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-092921-F163-PangPrimeSquareConcatenations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ef218b7161b5c02c593e4073a79793cde91400f079e9ac02eafd37edc217727e",
+      "source": {
+        "revision": "3fef4f42b4974e64b2cd66ceb04272cb9aafcb62",
+        "path": "README.md",
+        "sha256": "e1d7990905d9a4798253c4f1af06586d61c55cd7c5142d106ee03ed41231159b",
+        "authors": [
+          "Pang Ern"
+        ],
+        "locator": "Pang Ern, OEIS A395338, revision forty one, lines five through seven, final membership rule and infinitude conjecture.",
+        "prior_credit": "Pang Ern proposed infinitude in April 2026. The current statement uses the final definition clarified by M. F. Hasler. Robert Israel and Hasler gave families. Open Math Agents records a statement by gblacher2 and two proposed conditional reductions by para1lel and dchaplinsky."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many primes $p$ whose square can be split into two different nonzero squares by a single cut in its decimal expansion, with neither block starting with zero?",
+          "title": "Infinitely many primes whose squares split into two different nonzero squares",
+          "value": "A positive answer needs qualifying primes beyond every bound. The two known families give candidates, but neither requires infinitely many of them to be prime."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个素数 $p$，使得把 $p^2$ 的十进制写法一刀切开，就能得到两个不同的非零平方数，且两段都不以零开头？",
+          "title": "平方能拆成两个不同非零平方数的素数是否有无穷多个",
+          "value": "肯定回答需要在任意上界之外找到合格素数。两个已知数族给出了候选数，其中素数是否足够多仍需论证。"
+        }
+      }
+    }
+  }
 }
